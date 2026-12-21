@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "be-enterprise-check"
+version = "0.1.0"
+description = "Check one saved Belgian enterprise number offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["belgium", "enterprise-number", "check-digit", "modulo-97", "identifier", "offline"]
+
+[project.scripts]
+be-enterprise-check = "be_enterprise_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/be-enterprise-check"
+Issues = "https://github.com/bde-labs/be-enterprise-check/issues"
+
+[tool.setuptools]
+packages = ["be_enterprise_check"]
